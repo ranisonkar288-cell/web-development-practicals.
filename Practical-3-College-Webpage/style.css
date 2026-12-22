@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; color: #253047; background: #f5f8fc; line-height: 1.6; }
+.hero { text-align: center; padding: 48px 20px; color: white; background: linear-gradient(120deg, #173b68, #2879a8); }
+.hero h1 { margin: 0 0 8px; font-family: Georgia, serif; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; padding: 12px; background: #102b4c; }
+nav a { color: white; text-decoration: none; padding: 9px 16px; border-radius: 6px; }
+nav a:hover { background: #f0b84b; color: #172033; }
+main { max-width: 1000px; margin: auto; padding: 24px; }
+section { margin: 22px 0 34px; }
+h2 { color: #173b68; }
+.course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 18px; }
+.course-card { padding: 20px; border: 2px solid #c7d9e8; border-radius: 12px; background: white; box-shadow: 0 5px 14px #102b4c12; }
+.course-card h3 { color: #176b91; margin-top: 0; }
+.contact { padding: 18px; border-left: 5px solid #f0b84b; background: #fff; }
+footer { text-align: center; padding: 16px; background: #102b4c; color: white; }
